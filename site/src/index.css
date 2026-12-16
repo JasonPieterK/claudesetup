@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --paper: #f6f4ef;
+  --card: #fdfcf9;
+  --ink: #17140f;
+  --muted: #6b655a;
+  --line: #e3ded3;
+  --accent: #c94a16;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f0e0c;
+    --card: #171512;
+    --ink: #f1ede4;
+    --muted: #9a9386;
+    --line: #2a2722;
+    --accent: #ff7a45;
+  }
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: var(--accent); color: var(--paper); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.dots {
+  background-image: radial-gradient(var(--line) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Markdown inside rule cards */
+.md { font-size: 0.95rem; line-height: 1.65; color: var(--ink); }
+.md > * + * { margin-top: 0.75rem; }
+.md ul, .md ol { padding-left: 1.25rem; }
+.md ul { list-style: disc; }
+.md ol { list-style: decimal; }
+.md li + li { margin-top: 0.3rem; }
+.md li::marker { color: var(--muted); }
+.md strong { font-weight: 600; }
+.md code { font-family: var(--font-mono); font-size: 0.85em; background: var(--paper); border: 1px solid var(--line); padding: 0.05rem 0.35rem; border-radius: 5px; }
+.md pre { font-family: var(--font-mono); font-size: 0.8rem; background: var(--paper); border: 1px solid var(--line); padding: 1rem; border-radius: 12px; overflow-x: auto; }
+.md pre code { background: none; border: 0; padding: 0; }
+.md table { width: 100%; border-collapse: collapse; font-size: 0.88rem; display: block; overflow-x: auto; }
+.md th, .md td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.md th { color: var(--muted); font-weight: 500; }
+.md a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
