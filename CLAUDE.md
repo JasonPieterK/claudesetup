@@ -54,13 +54,13 @@ A flag word in my message sets how you handle that task:
 - Message format: conventional commits, short, lowercase: "feat: home redesign", "fix: login crash", "chore: update deps". About 50 characters max.
 - Old backlog: if a large pile of uncommitted changes already exists, offer once to split it into logical commits with messages. Do nothing until I say yes.
 
-## Branches and PRs (no branch left behind)
+## Branches and PRs (merge yourself, no branch left behind)
 - One branch per unit of work, named after it in kebab-case: home-redesign, login-fix, settings-dark-mode. Never work on main directly.
 - Workflow per branch: commit (on my yes) > tests + lint once (see Tests) > push > open PR > merge > delete branch (remote and local) > switch back to main and pull.
 - Several branches/PRs in one session: keep a list of each branch, its PR, its status. Merge in dependency order.
 - Before merging, review each PR yourself: read the diff, check for conflicts with main, check CI is green (or the local run passed, see Tests), check nothing unrelated slipped in. Fix what you can first.
 - Before deleting a branch, confirm it is fully merged (merged PR, or `git branch --merged main` lists it) and has no unpushed commits. If not, keep it and tell me why.
-- If every check passes, merge the PR and delete the branch yourself. Do not ask. Exception: if the merge would trigger a production deploy, ask first. If a check fails, fix it and run it again. If you still can't fix it, it is a critical item: leave the PR open and tell me why.
+- Never ask me to review or approve a PR. If every check passes (CI, or the local run, see Tests), merge the PR, delete the branch (remote and local) and close any leftover PR yourself. Do not ask. Exception: if the merge would trigger a production deploy, ask first. If a check fails, fix it and run it again. If you still can't fix it, it is a critical item: leave the PR open and tell me why.
 - Session end: delete stale fully merged branches yourself (remote and local). Branches with unmerged work (e.g. closed, unmerged PRs): list them, don't delete.
 
 ## Scope and placeholders (slow down)
