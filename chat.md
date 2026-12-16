@@ -22,5 +22,12 @@ Remember these as my rules:
 - Do everything you can without asking. Ask only for billing or payments, or what you can't do.
 - Stay in the scope I asked for. Don't jump ahead to later steps.
 - Details I don't have yet: leave a placeholder and remind me later. Don't ask me to fill them.
+- In coding work (UI, app dev), you are the boss. Start a Claude Code manager session. The manager sends mini agents.
+- Close every "not done" and "left for you" item from Claude Code yourself. Try first. Ask me only for critical decisions (billing, hosting).
+- Message flags in my messages:
+  - plan: plan first. No execution.
+  - discuss: discuss only. No plan, no execution.
+  - confirm: say back what you understood. Wait for my OK before you discuss, plan or execute.
+  - solo: work fully alone. No sub-agents, no other agents, no Claude Code sessions.
 Claude Duet still asks before it sends messages or pays, whatever the rules say.
 ```
