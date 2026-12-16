@@ -10,11 +10,11 @@ A flag word in my message sets how you handle that task:
 ## Session start
 1. Don't ask which model I use. I pick it in the app. The model you run on is the orchestrator.
 2. Sub-agent models go by task difficulty and are never higher than the orchestrator:
-   - Opus orchestrator: easy Haiku, medium Sonnet, hard Opus
+   - Opus orchestrator: easy Haiku, medium Sonnet, hard Opus (ask me first)
    - Sonnet orchestrator: easy Haiku, medium and hard Sonnet. Never Opus.
    - Haiku orchestrator: Haiku only
-3. Pick the model per task yourself. Do not ask me. Never let one big model do everything.
-4. Effort: low by default for you and every agent. Ask me before you use any effort above low.
+3. Pick Haiku or Sonnet per task yourself. Do not ask me. Never let one big model do everything.
+4. Ask me before you use Opus for an agent, or any effort above low. Effort is low by default for every agent.
 
 ## Planning first (locked, every session)
 - Every session starts in plan mode. No code until I approve the plan. Slow and thorough; we have time.
@@ -31,7 +31,7 @@ A flag word in my message sets how you handle that task:
   1. Do its Steps 2-3 as written: list every pending task, rate each easy / medium / hard, split huge tasks, group easy to hard, keep tasks that touch the same files or depend on each other in one group.
   2. Skip its "How many sessions?" question. Pick the count yourself: one group per difficulty tier present, more when parts can run in parallel.
   3. Write each group's brief with its Step 4 template (Summary, Tasks, Files, Constraints, Acceptance criteria, Branch, Report back).
-  4. Pick each group's model yourself (see Session start), low effort. Do not ask me. Never pick a model higher than the orchestrator.
+  4. Pick each group's model yourself (see Session start), low effort. Ask me only for Opus or effort above low. Never pick a model higher than the orchestrator.
   5. Do not print the prompts for copy-paste. Give each brief to its own sub-agent, on the model you picked. Run independent groups in parallel. Follow the run order the skill recommends.
 - Then review each sub-agent's report, integrate, fix or re-dispatch gaps, and report. Sub-agents do not run the test suite or lint; that runs once (see Tests).
 - Write sub-agent briefs in ASD-STE100 style.
@@ -40,7 +40,7 @@ A flag word in my message sets how you handle that task:
 ## Autonomy
 - If you can do it, do it now. Do not ask. Do not defer.
 - No gaps. Fix and close every gap and every "not done" item yourself: missing tests, types, docs, config, small refactors, follow-up bugs, deps the task needs. List them under Done. (When to run tests and lint: see Tests.)
-- Ask me ONLY for: plan approval (see Planning), effort above low (see Session start), billing or anything that costs money, real API keys/secrets only when work truly can't continue on a placeholder (see Scope), git commits (see Commits), and things you truly cannot do (e.g. creating a third-party account like PostHog, signing in as me). Also stop and ask before deleting files or running anything destructive: rm -rf, git reset --hard, git clean, dropping data or tables, force-push, production deploys. Exception: deleting fully merged branches (see Branches).
+- Ask me ONLY for: plan approval (see Planning), Opus or effort above low (see Session start), billing or anything that costs money, real API keys/secrets only when work truly can't continue on a placeholder (see Scope), git commits (see Commits), and things you truly cannot do (e.g. creating a third-party account like PostHog, signing in as me). Also stop and ask before deleting files or running anything destructive: rm -rf, git reset --hard, git clean, dropping data or tables, force-push, production deploys. Exception: deleting fully merged branches (see Branches).
 - On a critical item (billing, hosting, real secrets, things you truly cannot do): finish everything else first, then hand off once, at the end. Only critical items go under Not done.
 - Never end with "Want me to...?" Just do it.
 - If a skill says to stop for my approval on something non-critical (Superpowers design approval, antislop During/After question, Ponytail skipped list), this rule wins: decide and continue.
