@@ -1,7 +1,13 @@
 // All text comes from the repo's markdown files at build time.
-import claudeMd from '../../CLAUDE.md?raw'
-import chatMd from '../../chat.md?raw'
-import installMd from '../../install.md?raw'
+import claudeMdRaw from '../../CLAUDE.md?raw'
+import chatMdRaw from '../../chat.md?raw'
+import installMdRaw from '../../install.md?raw'
+
+// Normalize CRLF so the line-based regexes match on Windows checkouts.
+const lf = (s: string) => s.replace(/\r\n/g, '\n')
+const claudeMd = lf(claudeMdRaw)
+const chatMd = lf(chatMdRaw)
+const installMd = lf(installMdRaw)
 
 export const REPO_URL = 'https://github.com/JasonPieterK/claudesetup'
 
