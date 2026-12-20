@@ -59,10 +59,10 @@ export function Hero() {
           {words.map((w, i) => (
             <motion.span
               key={i}
-              className={`mr-[0.22em] inline-block ${i >= 4 ? 'italic text-accent' : ''}`}
+              className={`mr-[0.22em] inline-block ${i >= 4 ? 'italic text-accent-text' : ''}`}
               initial={{ opacity: 0, y: '0.4em', filter: 'blur(8px)' }}
               animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-              transition={{ duration: 0.7, delay: 0.08 * i, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.5, delay: 0.06 * i, ease: [0.22, 1, 0.36, 1] }}
             >
               {w}
             </motion.span>
@@ -72,7 +72,7 @@ export function Hero() {
         <motion.p
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.55 }}
+          transition={{ duration: 0.4, delay: 0.5 }}
           className="mt-6 max-w-xl text-lg text-muted text-pretty"
         >
           Standing rules for AI agents: plan first, small commits, short output, no gaps. Copy a prompt, paste it, done.
@@ -81,7 +81,7 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, delay: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.45, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="mt-10 max-w-2xl overflow-hidden rounded-2xl border border-line bg-card shadow-[0_1px_0_var(--line),0_20px_40px_-24px_rgb(0_0_0/0.25)]"
         >
           <div className="flex items-center gap-1.5 border-b border-line px-4 py-2.5">
@@ -92,7 +92,7 @@ export function Hero() {
           </div>
           <div className="flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="min-h-[3em] font-mono text-sm leading-relaxed sm:min-h-0">
-              <span className="text-accent">›</span> {typed}
+              <span className="text-accent-text">›</span> {typed}
               <span className="ml-0.5 inline-block h-4 w-[2px] translate-y-0.5 bg-ink motion-safe:animate-pulse" aria-hidden />
             </p>
             <CopyButton text={quick} variant="solid" />
@@ -102,11 +102,11 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 0.5, delay: 0.9 }}
+          transition={{ duration: 0.4, delay: 0.8 }}
           className="mt-6 flex flex-wrap items-center gap-3"
         >
           <CopyButton text={claudeFull} label="Copy full CLAUDE.md" />
-          <a href="#prompts" className="h-9 rounded-full px-4 text-sm leading-9 text-muted transition-colors hover:text-ink">
+          <a href="#prompts" className="inline-flex h-11 items-center rounded-full px-4 text-sm text-muted transition-[color,transform] duration-150 ease-out active:scale-[0.97] pointer-fine:hover:text-ink">
             All prompts ↓
           </a>
         </motion.div>

@@ -7,7 +7,7 @@ export function Skills() {
   return (
     <section id="skills" className="mx-auto max-w-5xl px-5 py-20 sm:py-28">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">03 · Skills</p>
+        <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-text">03 · Skills</p>
         <h2 className="mt-3 font-serif text-4xl sm:text-5xl">{installTitle}</h2>
         <p className="mt-2 text-muted">{installIntro}</p>
       </Reveal>

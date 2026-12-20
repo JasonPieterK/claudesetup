@@ -22,15 +22,15 @@ export default function App() {
       </a>
       <header className="sticky top-0 z-40 border-b border-line bg-paper/80 backdrop-blur-md">
         <nav className="mx-auto flex h-14 max-w-5xl items-center gap-1 px-5">
-          <a href="#" className="mr-auto font-mono text-sm font-semibold">
-            claude<span className="text-accent">.md</span>
+          <a href="#" className="mr-auto inline-flex min-h-11 items-center font-mono text-sm font-semibold">
+            claude<span className="text-accent-text">.md</span>
           </a>
           {links.map(([l, h]) => (
-            <a key={h} href={h} className="hidden rounded-full px-3 py-1.5 text-sm text-muted transition-colors hover:text-ink sm:inline-block">
+            <a key={h} href={h} className="hidden min-h-11 items-center rounded-full px-3 text-sm text-muted transition-colors pointer-fine:hover:text-ink sm:inline-flex">
               {l}
             </a>
           ))}
-          <a href={REPO_URL} className="rounded-full border border-line px-3 py-1.5 text-sm transition-colors hover:border-ink">
+          <a href={REPO_URL} className="inline-flex min-h-11 items-center rounded-full border border-line px-3 text-sm transition-colors pointer-fine:hover:border-ink">
             GitHub
           </a>
         </nav>
@@ -45,7 +45,7 @@ export default function App() {
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-10 text-sm text-muted sm:flex-row sm:justify-between">
           <span>Built from the repo's markdown on every push to main.</span>
-          <a href={REPO_URL} className="hover:text-ink">jasonpieterk2/claude.md</a>
+          <a href={REPO_URL} className="inline-flex min-h-11 items-center pointer-fine:hover:text-ink">MIT licensed · Source on GitHub</a>
         </div>
       </footer>
     </MotionConfig>

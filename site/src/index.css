@@ -10,6 +10,7 @@
   --color-muted: var(--muted);
   --color-line: var(--line);
   --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -20,6 +21,7 @@
   --muted: #6b655a;
   --line: #e3ded3;
   --accent: #c94a16;
+  --accent-text: #a83a0e;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -30,6 +32,7 @@
     --muted: #9a9386;
     --line: #2a2722;
     --accent: #ff7a45;
+    --accent-text: #ff7a45;
   }
 }
 

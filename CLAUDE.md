@@ -1,4 +1,4 @@
-# Standing rules (Paulus). Apply every session. Never drop them.
+# Standing rules. Apply every session. Never drop them.
 
 ## Message flags
 A flag word in my message sets how you handle that task:

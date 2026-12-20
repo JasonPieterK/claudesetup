@@ -34,11 +34,11 @@ export function CopyButton({ text, label = 'Copy', variant = 'ghost', className 
   }
 
   const base =
-    'relative inline-flex h-9 shrink-0 items-center gap-2 overflow-hidden rounded-full px-4 text-sm font-medium transition-colors duration-150 active:scale-[0.97] [transition-property:background-color,color,border-color,transform]'
+    'relative inline-flex h-11 shrink-0 items-center gap-2 overflow-hidden rounded-full px-4 text-sm font-medium transition-colors duration-150 active:scale-[0.97] [transition-property:background-color,color,border-color,transform]'
   const look =
     variant === 'solid'
-      ? 'bg-ink text-paper hover:bg-accent'
-      : 'border border-line bg-card text-ink hover:border-ink'
+      ? 'bg-ink text-paper pointer-fine:hover:bg-accent'
+      : 'border border-line bg-card text-ink pointer-fine:hover:border-ink'
   const text2 = state === 'done' ? 'Copied' : state === 'fail' ? 'Press ⌘C' : label
 
   return (

@@ -11,7 +11,7 @@ export function Prompts() {
   return (
     <section id="prompts" className="mx-auto max-w-5xl px-5 py-20 sm:py-28">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">01 · Prompts</p>
+        <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-text">01 · Prompts</p>
         <h2 className="mt-3 font-serif text-4xl sm:text-5xl">Pick your agent. Copy. Paste.</h2>
       </Reveal>
 
@@ -24,7 +24,7 @@ export function Prompts() {
               aria-selected={x.id === active}
               aria-controls="prompt-panel"
               onClick={() => setActive(x.id)}
-              className={`relative shrink-0 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-150 ${x.id === active ? 'text-paper' : 'text-muted hover:text-ink'}`}
+              className={`relative shrink-0 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-150 min-h-11 ${x.id === active ? 'text-paper' : 'text-muted pointer-fine:hover:text-ink'}`}
             >
               {x.id === active && (
                 <motion.span layoutId="tab-pill" className="absolute inset-0 rounded-full bg-ink" transition={{ type: 'spring', bounce: 0.18, duration: 0.45 }} />

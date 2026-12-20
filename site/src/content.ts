@@ -3,7 +3,7 @@ import claudeMd from '../../CLAUDE.md?raw'
 import chatMd from '../../chat.md?raw'
 import installMd from '../../install.md?raw'
 
-export const REPO_URL = 'https://github.com/jasonpieterk2/claude.md'
+export const REPO_URL = 'https://github.com/JasonPieterK/claudesetup'
 
 export type Section = { id: string; title: string; body: string; full: string }
 
