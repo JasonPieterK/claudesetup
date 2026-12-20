@@ -67,3 +67,5 @@ export const installTitle = installMd.match(/^# (.+)$/m)?.[1] ?? 'Install skills
 export const installIntro = installMd.split('```')[0].replace(/^# .+$/m, '').trim()
 export const installCmd = firstFence(installMd)
 export const installNotes = installMd.split(/^# Notes$/m)[1]?.trim() ?? ''
+
+export const skillPrompt = 'Install the claudesetup skill: save https://raw.githubusercontent.com/JasonPieterK/claudesetup/main/skills/claudesetup/SKILL.md to ~/.claude/skills/claudesetup/SKILL.md, then follow it to set up my standing rules.'

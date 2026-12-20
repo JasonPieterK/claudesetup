@@ -4,11 +4,13 @@ import { Hero } from './components/Hero'
 import { Prompts } from './components/Prompts'
 import { Rules } from './components/Rules'
 import { Skills } from './components/Skills'
+import { InstallSkill } from './components/InstallSkill'
 
 const links = [
   ['Prompts', '#prompts'],
   ['Rules', '#rules'],
   ['Skills', '#skills'],
+  ['Install', '#install'],
 ] as const
 
 export default function App() {
@@ -41,6 +43,7 @@ export default function App() {
         <Prompts />
         <Rules />
         <Skills />
+        <InstallSkill />
       </main>
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-10 text-sm text-muted sm:flex-row sm:justify-between">
