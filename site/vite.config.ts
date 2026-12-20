@@ -1,10 +1,10 @@
-import react from '@vitejs/plugin-react'
+﻿import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
-// Pages serves the site at /claudesetup/
+// Vercel serves the site at the root
 export default defineConfig({
-  base: '/claudesetup/',
+  base: '/',
   plugins: [react(), tailwindcss()],
   server: { fs: { allow: ['..'] } },
   build: { chunkSizeWarningLimit: 700 },

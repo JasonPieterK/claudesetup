@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "cd site && npm ci && npm run build",
+  "outputDirectory": "site/dist"
+}
